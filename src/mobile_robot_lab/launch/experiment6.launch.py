@@ -9,6 +9,7 @@ def generate_launch_description():
         executable="turtlesim_node",
         name="turtlesim",
         output="screen",
+        remappings=[("/turtle1/cmd_vel", "/cmd_vel")],
     )
 
     pid_controller = Node(
